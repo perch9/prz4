@@ -1,0 +1,1 @@
+<html><body><h1>reg.php</h1></body></html>

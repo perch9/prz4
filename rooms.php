@@ -1,0 +1,1 @@
+<html><body><h1>rooms.php</h1></body></html>
